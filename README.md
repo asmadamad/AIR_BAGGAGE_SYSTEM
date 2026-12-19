@@ -106,4 +106,4 @@ It must be downloaded and executed locally.
 
 ## Author
 Asma Damad  
-SYBCA Student
+TYBCA Student
